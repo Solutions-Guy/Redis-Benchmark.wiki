@@ -17,7 +17,7 @@ This repository has been created to reveal exactly how my team setup Redis, so o
 
 **Hardware Configuration**
 
-For the sake of simplicity, the Benchmark was performed on one node. 
+For the sake of simplicity, the Redis Benchmark was performed on one node. 
 * 1x 2U 4 node system
 * 2x Cascade Lake CPUs per node
 * 24x 32GB DDR4 2933 MHz per node
