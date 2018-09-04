@@ -16,19 +16,19 @@ but to optimize performance. Since Redis is such an important database solution 
 This repository has been created to reveal exactly how my team setup Redis, so other companies can configure their servers in a similar manner to compare against our Redis benchmark.
 
 **Hardware Configuration**
-2U 4 note system
-2x Cascade Lake CPUs
-24x 32GB DDR4 2933 MHz
-6x 2.5" NVMe/PCIe SSD Series
+* 2U 4 note system
+* 2x Cascade Lake CPUs
+* 24x 32GB DDR4 2933 MHz
+* 6x 2.5" NVMe/PCIe SSD Series
 
 **Software Stack**
 
-ESXi 6.7
-RHEL 
-Redis 4.0.11
-6 VMs,
-CPU per VM: 7 vCPU
-Memory per VM: 126GB of Memory
+* ESXi 6.7
+* RHEL 
+* Redis 4.0.11
+* 6 VMs,
+* CPU per VM: 7 vCPU
+* Memory per VM: 126GB of Memory
 
 **Network Topology**
 
