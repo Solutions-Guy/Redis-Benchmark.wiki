@@ -16,10 +16,12 @@ but to optimize performance. Since Redis is such an important database solution 
 This repository has been created to reveal exactly how my team setup Redis, so other companies can configure their servers in a similar manner to compare against our Redis benchmark.
 
 **Hardware Configuration**
-* 2U 4 note system
-* 2x Cascade Lake CPUs
-* 24x 32GB DDR4 2933 MHz
-* 6x 2.5" NVMe/PCIe SSD Series
+
+For the sake of simplicity, the Benchmark was performed on one node. 
+* 1x 2U 4 node system
+* 2x Cascade Lake CPUs per node
+* 24x 32GB DDR4 2933 MHz per node
+* 6x 2.5" NVMe/PCIe SSD Series per node
 
 **Software Stack**
 
