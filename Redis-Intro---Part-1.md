@@ -44,4 +44,6 @@ Host 2:
 * M = Redis Cluster, Master Servers for the Database
 
 **Hardware Configuration**
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/HW%20Overview.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/HW%20Overview%20v2.png?raw=true)
+
+**See Part 2 for Server Configurations**
