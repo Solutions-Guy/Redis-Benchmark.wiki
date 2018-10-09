@@ -23,15 +23,6 @@ For the sake of simplicity, the Redis Benchmark was performed on one node.
 * 24x 32GB DDR4 2933 MHz per node (768GB of RAM per node)
 * 6x 2.5" NVMe/PCIe SSD Series per node
 
-**Software Stack**
-
-* ESXi 6.7
-* RHEL 7.4
-* Redis 4.0.11
-* 6 VMs
-* vCPU per VM: 8
-* Memory per VM: 128GB of Memory
-
 **Network Topology**
 
 ![](https://github.com/Solutions-Guy/NoSQL/blob/master/Redis%20Topology.png?raw=true)
