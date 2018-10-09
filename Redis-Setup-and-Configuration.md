@@ -36,6 +36,9 @@ For the sake of simplicity, the Redis Benchmark was performed on one node.
 
 ![](https://github.com/Solutions-Guy/NoSQL/blob/master/Redis%20Topology.png?raw=true)
 
+T = Threads, Redis Pipeline for Load Generating Clients
+TLB = Load Balancer, HAProxy for Creating Random Key Patterns
+M = Redis Cluster, Master Servers for the Database
+
 **Hardware Configuration**
 ![](https://github.com/Solutions-Guy/NoSQL/blob/master/HW%20Overview.png?raw=true)
-
