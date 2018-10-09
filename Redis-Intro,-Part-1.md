@@ -23,17 +23,6 @@ For the sake of simplicity, the Redis Benchmark was performed on one node.
 * 24x 32GB DDR4 2933 MHz per node (768GB of RAM per node)
 * 6x 2.5" NVMe/PCIe SSD Series per node
 
-**Network Topology**
-
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/Redis%20Topology.png?raw=true)
-
-Host 1:
-* T = Threads, Redis Pipeline for Load Generating Clients
-* TLB = Load Balancer, HAProxy for Creating Random Key Patterns
-
-Host 2:
-* M = Redis Cluster, Master Servers for the Database
-
 **Hardware Configuration**
 
 ![](https://github.com/Solutions-Guy/NoSQL/blob/master/HW%20Overview%20v2.png?raw=true)
