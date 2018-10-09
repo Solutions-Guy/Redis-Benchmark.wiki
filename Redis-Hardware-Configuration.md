@@ -1,6 +1,5 @@
-**Hardware Configuration**
+**ToR Switch**
 
-ToR Switch
 * 1x SSE-C3632S
   * 32 x 40Gbps Ethernet QSFP28 ports
   * 32 x 100Gbps Ethernet QSFP28 ports
@@ -9,6 +8,8 @@ ToR Switch
   * RJ-45 serial console
   * Type A USB 2.0 port
 * Cumulus License
+
+**Compute Nodes**
 
 A Load Generator was setup to randomly create data and requests. The node was also used as a load balancer to reduce bottlenecks and latency.
 * 1x 2U 4 node system, 2029BT-HNR (Node A: Load Generation)
