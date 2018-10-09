@@ -1,6 +1,6 @@
 To make the deployment as simple as possible, we decided to use a very simply software stack to scale out Redis performance, since Redis can only access memory at the speed of a single core.
 
-Below is the configuration we used to partition server memory across multiple Redis Clusters on different cores. This was achieved by using a load balancer to fragment the key space and randomly distribute the load among the various instances. 
+Below is the configuration we used to partition server memory across multiple Redis Clusters on different cores. This was achieved by using a load balancer to fragment the key space and randomly distribute the load across the various instances. 
 
 **Software Stack**
 
