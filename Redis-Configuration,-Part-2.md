@@ -1,0 +1,65 @@
+To make the deployment as simple as possible, we decided to use a very simply software stack to scale out Redis performance, since Redis can only access memory at the speed of a single core.
+
+Below is the configuration we used to partition server memory across multiple Redis Clusters on different cores. This was achieved by using a load balancer to fragment the key space and randomly distribute the load among the various instances. 
+
+**Software Stack**
+
+* ESXi 6.7
+* RHEL 7.4
+* Redis 4.0.11
+* 6 VMs
+* vCPU per VM: 8
+* Memory per VM: 128GB of Memory
+
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Deployment%20Scenario.png?raw=true)
+
+The diagram below illustrates the network topology for the two host nodes. 
+
+Host 1:
+* T = Threads, Redis Pipeline for Load Generating Clients
+* TLB = Load Balancer, HAProxy for Creating Random Key Patterns
+
+Host 2:
+* M = Redis Cluster, Master Servers for the Database
+
+**Network Topology**
+
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Redis%20Topology.png?raw=true)
+
+Host 1 is only responsible for generating load to simulate a scenario where Keys and Values are randomly Set and Requested, which is the primary test we will be running against the Redis Server on Host 2. 
+
+**ESXi Overview**
+
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20Overview.png?raw=true)
+
+**ESXi Datastores**
+
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20Datastores.png?raw=true)
+
+**ESXi Devices**
+
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20Devices.png?raw=true)
+
+**ESXi Partition Type**
+
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20Partition%20Type.png?raw=true)
+
+**ESXi Redis VM Details**
+
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20Redis%20VM%20Details.png?raw=true)
+
+**ESXi VM List**
+
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20VM%20List.png?raw=true)
+
+**ESXi Adapters**
+
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20Adapters.png?raw=true)
+
+**ESXi VM Network**
+
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20VM%20Network.png?raw=true)
+
+**ESXi Network Settings**
+
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20Network%20Settings.png?raw=true)
