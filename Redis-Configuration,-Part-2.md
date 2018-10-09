@@ -26,7 +26,7 @@ Host 2:
 
 ![](https://github.com/Solutions-Guy/NoSQL/blob/master/Redis%20Topology.png?raw=true)
 
-Host 1 is only responsible for generating load to simulate a scenario where Keys and Values are randomly Set and Requested, which is the primary test we will be running against the Redis Server on Host 2. 
+Host 1 is only responsible for generating load to simulate a scenario where Keys and Values are randomly Set and Requested, which is the primary test we will be running against the Redis Server on Host 2. Below are screenshots on how we configured ESXi on Host 2. 
 
 **ESXi Overview**
 
@@ -53,6 +53,8 @@ Host 1 is only responsible for generating load to simulate a scenario where Keys
 ![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20VM%20List.png?raw=true)
 
 **ESXi Adapters**
+
+It's important to note that iSCSI was disabled for the ESXi Adapters. To setup virtual connections for the database, vmhba1 through vmhba6 were configured for 6x NVMe drives installed on Host 2.
 
 ![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20Adapters.png?raw=true)
 
