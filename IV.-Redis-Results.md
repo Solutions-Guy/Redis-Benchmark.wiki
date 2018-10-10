@@ -28,6 +28,6 @@ The variables we used for the testing were:
 
 **Latency**
 
-| Min| Max | Average (ms)| 
-| ---- | ------- | -------- |
-| 0 | 416 | 0.50 (15323 samples) |
+| Min | Max | Average (ms)| Samples |
+| --- | --- | ----------- | ------- |
+| 0 | 416 | 0.50 | 15323 |
