@@ -1,5 +1,3 @@
-**Background**
-
 The biggest tech companies in the world are using NoSQL to support modern applications. It is a database solution that is recognized for ease of development, functionality, and performance at scale. Many large-scale companies use a combination of NoSQL servers, as different solutions have different features. 
 
 Today, the most popular NoSQL solutions are:
