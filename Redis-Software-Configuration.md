@@ -11,7 +11,7 @@ Below is the configuration we used to partition server memory across multiple Re
 * vCPU per VM: 8
 * Memory per VM: 128GB of Memory
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/Deployment%20Scenario.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/Deployment%20Scenario.png?raw=true)
 
 The diagram below illustrates the network topology for the two host nodes. 
 
@@ -24,44 +24,44 @@ Host 2:
 
 **Network Topology**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/Redis%20Topology.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/Redis%20Topology.png?raw=true)
 
 Host 1 is only responsible for generating load to simulate a scenario where Keys and Values are randomly Set and Requested, which is the primary test we will be running against the Redis Server on Host 2. Below are screenshots on how we configured ESXi on Host 2. 
 
 **ESXi Overview**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20Overview.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20Overview.png?raw=true)
 
 **ESXi Datastores**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20Datastores.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20Datastores.png?raw=true)
 
 **ESXi Devices**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20Devices.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20Devices.png?raw=true)
 
 **ESXi Partition Type**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20Partition%20Type.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20Partition%20Type.png?raw=true)
 
 **ESXi Redis VM Details**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20Redis%20VM%20Details.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20Redis%20VM%20Details.png?raw=true)
 
 **ESXi VM List**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20VM%20List.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20VM%20List.png?raw=true)
 
 **ESXi Adapters**
 
 It's important to note that iSCSI was disabled for the ESXi Adapters. To setup virtual connections for the database, vmhba1 through vmhba6 were configured for 6x NVMe drives installed on Host 2.
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20Adapters.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20Adapters.png?raw=true)
 
 **ESXi VM Network**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20VM%20Network.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20VM%20Network.png?raw=true)
 
 **ESXi Network Settings**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/ESXi%20Network%20Settings.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20Network%20Settings.png?raw=true)
