@@ -27,4 +27,4 @@ For the sake of simplicity, the Redis Benchmark was performed on only one node.
 
 Below is an illustration for how the hardware was configured with the switch.
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/HW%20Overview%20v2.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/HW%20Overview%20v2.png?raw=true)
