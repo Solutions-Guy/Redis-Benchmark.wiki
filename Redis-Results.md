@@ -10,13 +10,8 @@ The variables we used for the testing were:
 
 **Test 1**
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
-| Type | Ops/Sec | Hits/sec | Misses/sec | MOVED/sec | ASK/sec | Latency KB/sec |
-| ---- | ------- | -------- | ---------- | --------- | ------- | -------------- |
+| Type | Ops/Sec | Hits/sec | Misses/sec | MOVED/sec | ASK/sec | Latency | KB/sec |
+| ---- | ------- | -------- | ---------- | --------- | ------- | ------- | ------ |
 | Sets | 2386598.98 | --- | ---	| 0 | 0	| 195.34 | 344679.07 |
 | Gets | 9546395.93 | 9546395.93 | 0 | 0 | 0 | 195.337 | 1332103.1 | 
 | Waits | 0 | --- | --- | --- |	--- | 0	| --- |
@@ -24,12 +19,15 @@ The variables we used for the testing were:
 
 **Test 2**
 
-Type	Ops/Sec	Hits/sec	Misses/sec	MOVED/sec	ASK/sec	Latency	KB/sec
-Sets	2379750.75	---	---	0	0	193.747	343690.04
-Gets	9519003.01	9519003.01	0	0	0	193.743	1328280.69
-Waits	0	---	---	---	---	0	---
-Totals	11898753.77	9519003.01	0	0	0	193.744	1671970.72
+| Type | Ops/Sec | Hits/sec | Misses/sec | MOVED/sec | ASK/sec | Latency | KB/sec |
+| ---- | ------- | -------- | ---------- | --------- | ------- | ------- | ------ |
+| Sets | 2379750.75 | --- | --- | 0 | 0	| 193.747 | 343690.04 |
+| Gets | 9519003.01 | 9519003.01 | 0 | 0 | 0 | 193.743 | 1328280.69 |
+| Waits | 0 | --- | --- | --- | --- | 0	| --- |
+| Totals | 11898753.77 | 9519003.01 | 0	| 0 | 0	| 193.744 | 1671970.72 |
 
 **Latency**
 
-min: 0, max: 416, average: 0.50 (15323 samples)
+| Min| Max | Average (ms)| 
+| ---- | ------- | -------- |
+| 0 | 416 | 0.50 (15323 samples) |
