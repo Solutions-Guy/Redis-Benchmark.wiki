@@ -30,38 +30,38 @@ Host 1 is only responsible for generating load to simulate a scenario where Keys
 
 **ESXi Overview**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20Overview.png?raw=true)
+![](https://github.com/Solutions-Guy/Redis-Benchmark/blob/master/Pictures/ESXi/ESXi%20Overview.png?raw=true)
 
 **ESXi Datastores**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20Datastores.png?raw=true)
+![](https://github.com/Solutions-Guy/Redis-Benchmark/blob/master/Pictures/ESXi/ESXi%20Datastores.png?raw=true)
 
 **ESXi Devices**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20Devices.png?raw=true)
+![](https://github.com/Solutions-Guy/Redis-Benchmark/blob/master/Pictures/ESXi/ESXi%20Devices.png?raw=true)
 
 **ESXi Partition Type**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20Partition%20Type.png?raw=true)
+![](https://github.com/Solutions-Guy/Redis-Benchmark/blob/master/Pictures/ESXi/ESXi%20Partition%20Type.png?raw=true)
 
 **ESXi Redis VM Details**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20Redis%20VM%20Details.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi/ESXi%20Redis%20VM%20Details.png?raw=true)
 
 **ESXi VM List**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20VM%20List.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi/ESXi%20VM%20List.png?raw=true)
 
 **ESXi Adapters**
 
 It's important to note that iSCSI was disabled for the ESXi Adapters. To setup virtual connections for the database, vmhba1 through vmhba6 were configured for 6x NVMe drives installed on Host 2.
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20Adapters.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi/ESXi%20Adapters.png?raw=true)
 
 **ESXi VM Network**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20VM%20Network.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi/ESXi%20VM%20Network.png?raw=true)
 
 **ESXi Network Settings**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi%20Network%20Settings.png?raw=true)
+![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi/ESXi%20Network%20Settings.png?raw=true)
