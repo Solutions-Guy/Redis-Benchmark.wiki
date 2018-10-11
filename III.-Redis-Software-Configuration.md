@@ -1,10 +1,8 @@
 To make the deployment as simple as possible, we decided to use a very simply software stack to scale out Redis performance, since Redis can only access memory at the speed of a single core.
 
-Below is the configuration we used to partition server memory across multiple Redis Clusters on different cores. This was achieved by using a load balancer to fragment the key space and randomly distribute the load across the various instances. 
+Below is the configuration we used to partition server memory across multiple Redis Clusters on different cores. This was achieved by using a load balancer to fragment the key space and distribute the load across the various instances. 
 
-The TCP/HTTP Load Balancer we used was HAProxy. Over the years it has become the de-facto standard opensource load balancer. It is often deployed by default in cloud platforms to load balance high velocity requests of different sizes, ie: Twitter.
-
-![](https://cdn.haproxy.com/wp-content/uploads/2018/05/HitlessReloadsAnimated.gif?raw=true)
+The TCP/HTTP Load Balancer we used was HAProxy. It has become the de-facto standard opensource load balancer and often deployed in cloud platforms to load balance high velocity requests of different sizes. Companies like Twitter actually use HAProxy and Redis to manage millions of Tweets a day. You can read more about their setup here: https://medium.com/@msudgh/build-a-redis-round-robin-balancing-cluster-using-haproxy-fbdf5ea16cd0.
 
 **Software Stack**
 
