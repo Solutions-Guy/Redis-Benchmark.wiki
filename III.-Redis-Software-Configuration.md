@@ -24,7 +24,7 @@ Host 2:
 
 **Network Topology**
 
-![](https://github.com/Solutions-Guy/NoSQL/blob/master/Pictures/ESXi/Redis%20Topology.png?raw=true)
+![](https://github.com/Solutions-Guy/Redis-Benchmark/blob/master/Pictures/Redis/Redis%20Topology.png?raw=true)
 
 Host 1 is only responsible for generating load to simulate a scenario where Keys and Values are randomly Set and Requested, which is the primary test we will be running against the Redis Server on Host 2. Below are screenshots on how we configured ESXi on Host 2. 
 
