@@ -2,6 +2,10 @@ To make the deployment as simple as possible, we decided to use a very simply so
 
 Below is the configuration we used to partition server memory across multiple Redis Clusters on different cores. This was achieved by using a load balancer to fragment the key space and randomly distribute the load across the various instances. 
 
+The TCP/HTTP Load Balancer we used was HAProxy. Over the years it has become the de-facto standard opensource load balancer. It is often deployed by default in cloud platforms to load balance high velocity requests of different sizes, ie: Twitter.
+
+![](https://cdn.haproxy.com/wp-content/uploads/2018/05/HitlessReloadsAnimated.gif?raw=true)
+
 **Software Stack**
 
 * ESXi 6.7
