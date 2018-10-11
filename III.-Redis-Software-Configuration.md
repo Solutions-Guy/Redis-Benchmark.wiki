@@ -6,6 +6,7 @@ Below is the configuration we used to partition server memory across multiple Re
 
 * ESXi 6.7
 * RHEL 7.4
+* HAProxy 1.4.27
 * Redis 4.0.11
 * 6 VMs
 * vCPU per VM: 8
