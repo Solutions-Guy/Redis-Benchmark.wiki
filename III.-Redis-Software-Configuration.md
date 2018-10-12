@@ -4,8 +4,6 @@ Below is the configuration we used to partition server memory across multiple Re
 
 The TCP/HTTP Load Balancer we used was HAProxy. Over the years it has become the de-facto standard opensource load balancer. Companies like Twitter use this load balancer to process high velocity requests of different sizes. 
 
-![](https://cdn.haproxy.com/wp-content/uploads/2018/05/HitlessReloadsAnimated.gif?raw=true)
-
 **Software Stack**
 
 * ESXi 6.7
