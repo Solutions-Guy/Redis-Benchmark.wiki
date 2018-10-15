@@ -1,4 +1,4 @@
-With an 8th generation CPU and support for up to 2933MHz DDR4 memory, we have been able to achieve ~4x more operations per second than the other published benchmarks with NVMe storage. We achieved 11.9 ops/sec with an average latency of 0.50 ms on one compute node and 10GbE fabric.
+With two 8th generation CPUs and support for up to 2933MHz DDR4 memory, we have been able to achieve ~4x more operations per second than the other published benchmarks with NVMe storage. We achieved 11.9 ops/sec with an average latency of 0.50 ms on one compute node and 10GbE fabric.
 
 We compared our results to the latest benchmark results from Redis Labs, which can be found here: http://lp.redislabs.com/rs/915-NFD-128/images/WP-RedisLabs-Intel-NVMe-Benchmark-102-Web.pdf
 
