@@ -1,4 +1,14 @@
-We were able to achieve 11.9 Million Operations per second with an average latency of 0.50 ms on one compute node and 10GbE fabric.
+We were able to achieve 11.9 Million Operations per second with an average latency of 0.50 ms on one compute node and 10GbE fabric. With an 8th generation CPU and support for up to 2933MHz DDR4 memory, we have been able to achieve 4x more operations per second than the other published benchmarks with NVMe storage. 
+
+We compared our results to the latest benchmark results from Redis Labs, which can be read about here: http://lp.redislabs.com/rs/915-NFD-128/images/WP-RedisLabs-Intel-NVMe-Benchmark-102-Web.pdf
+
+Their hardware configuration is below:
+• Intel(R) Xeon(R) CPU E5-2699 v4 @ 2.20GHz
+• 2-sockets, 88 hardware threads, 44 cores (22 cores/socket)
+• 128GB of memory (8GB DDR4 DIMMs at 2133 MHz)
+• Four Intel® SSD DC P3700
+
+Our test variables were setup very similarly, modifying only the amount of threads to suit our CPU, and the results have been replicable with roughly the same amount of results. 
 
 The variables we used for the testing were:
 * 100 byte keys
