@@ -3,10 +3,10 @@ With an 8th generation CPU and support for up to 2933MHz DDR4 memory, we have be
 We compared our results to the latest benchmark results from Redis Labs, which can be found here: http://lp.redislabs.com/rs/915-NFD-128/images/WP-RedisLabs-Intel-NVMe-Benchmark-102-Web.pdf
 
 Their hardware configuration is below:
-• Intel(R) Xeon(R) CPU E5-2699 v4 @ 2.20GHz
-• 2-sockets, 88 hardware threads, 44 cores (22 cores/socket)
-• 128GB of memory (8GB DDR4 DIMMs at 2133 MHz)
-• Four Intel® SSD DC P3700
+* Intel(R) Xeon(R) CPU E5-2699 v4 @ 2.20GHz
+* 2-sockets, 88 hardware threads, 44 cores (22 cores/socket)
+* 128GB of memory (8GB DDR4 DIMMs at 2133 MHz)
+* Four Intel® SSD DC P3700
 
 Our test variables were setup very similarly. We only modified the amount of threads to suit our CPU, which has 2 more cores per socket. 
 
