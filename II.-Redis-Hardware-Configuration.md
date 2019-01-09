@@ -12,14 +12,14 @@
 **Compute Nodes**
 
 A Load Generator was setup to randomly create data and requests. The node was also used as a load balancer to reduce bottlenecks and latency.
-* 1x 2U 4 node system, 2029BT-HNR (Node A: Load Generation)
+* 1x 2U 4 node system, 2029BZ-HNR (Node A: Load Generation)
   * 2x Cascade Lake CPUs per node (24 cores, 1.9GHz)
   * 24x 16GB DDR4 2933 MHz per node (384GB of RAM per node)
   * 1x 2.5" NVMe/PCIe SSD Series per node
   * SIOM 4-port 10GbE SFP+ (Only 2 ports were used for I/O)
 
 For the sake of simplicity, the Redis Benchmark was performed on only one node. 
-* 1x 2U 4 node system, 2029BT-HNR (Node B: Redis Cluster)
+* 1x 2U 4 node system, 2029BZ-HNR (Node B: Redis Cluster)
   * 2x Cascade Lake CPUs per node (24 cores, 2.3GHz)
   * 24x 32GB DDR4 2933 MHz per node (768GB of RAM per node)
   * 6x 2.5" NVMe/PCIe SSD Series per node
