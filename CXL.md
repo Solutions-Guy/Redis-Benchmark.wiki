@@ -1,0 +1,1 @@
+sudo numactl -m 0 -N 0 ./memtier_benchmark --data-size=1024 --requests=allkeys --key-minimum=1 --key-maximum=10000000 --random-data --threads=4 --pipeline=8 --clients=50 --server=127.0.0.1 --port=6379 --hide-histogram -x 4 --ratio=1:1 --key-pattern=P:P
